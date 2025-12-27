@@ -19,7 +19,7 @@ body {
 
 /* NAVBAR GENERAL */
 .navbar {
-    position: absolute;
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
@@ -29,6 +29,9 @@ body {
     animation: navbarFade 1s ease-out forwards;
     opacity: 0;
     transform: translateY(-20px);
+}
+.nombre {
+  color: white; /* o el color que uses en desktop */
 }
 
 /* HAMBURGER MENU */
@@ -125,6 +128,14 @@ body {
     width: 100%;
 }
 
+.nav-right nav ul li a { 
+    color: black; text-decoration: none;
+    } 
+
+.nav-right nav ul li a:hover 
+{ 
+    color: #7300FF; 
+ }
 /* CONTENEDOR DE LAS DOS MITADES */
 .layout {
     display: flex;
@@ -156,6 +167,7 @@ body {
     width: 500px; 
     height: auto; 
     flex-shrink: 0;
+    display: block;
 }
 .empty-box {
     width: 220px;
@@ -656,8 +668,7 @@ body {
 
     .left-panel,
     .right-panel {
-        width: 100%;
-        height: 40vh;
+     width: 100%; height: auto; padding: 0;
     }
 
     .right-panel h2 {
@@ -859,8 +870,7 @@ body {
 
     .left-panel,
     .right-panel {
-        width: 100%;
-        height: 50vh;
+          width: 100%; height: auto; padding: 0;
     }
 
     .right-panel h2 {
@@ -1192,6 +1202,37 @@ body {
         width: 80px;
         height: 80px;
     }
+
+    .card { 
+        max-width: 100%; 
+        height: 200px;
+        margin: 0; 
+    } 
+    
+    .card img { 
+        width: 100%; 
+        height: 100%; 
+        object-fit: cover; 
+        display: block; } 
+        
+        .overlay { 
+            font-size: 12px; 
+            padding: 6px; } 
+            
+            .overlay h3 { 
+                font-size: 14px;
+             } 
+             
+             
+             .overlay p {
+                 font-size: 12px; }
+            
+.right-panel video { display: none; }
+
+.nombre { color: #7300ff; 
+
+}
+
 }
 
 @media (max-width: 480px) {
