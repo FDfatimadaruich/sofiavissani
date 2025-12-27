@@ -152,7 +152,11 @@ body {
     animation: rightIn 1.2s ease forwards;
     opacity: 0;
 }
-
+.right-panel video { 
+    width: 500px; 
+    height: auto; 
+    flex-shrink: 0;
+}
 .empty-box {
     width: 220px;
     height: 20vh;
